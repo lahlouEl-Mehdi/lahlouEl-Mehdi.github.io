@@ -51,11 +51,14 @@
     /* ---------- Typed role ---------- */
     const typed = document.getElementById('typed');
     const roles = [
-        'Ingénieur Firmware / Logiciel Embarqué',
-        'C · STM32 · ARM Cortex-M',
-        'Bare metal & FreeRTOS',
-        'Débogage sur cible',
-        'UART · SPI · I²C · BLE',
+        'Ingénieur embarqué, support & applications',
+        'Firmware : C · Bare metal · FreeRTOS',
+        'Microcontrôleurs : STM32 · NXP · ESP32 · Raspberry pi 4',
+        'Interfaces : UART · SPI · I²C · BLE',
+        'Tests & validation : Débogage sur cible',
+        'Traitement du signal : Acquisition · Filtrage · Analyse',
+        'Réseaux : Ethernet · Routeurs · Switchs · VLAN · TCP/IP · UDP',
+        'Support client & applications : Diagnostic · Documentation technique',
     ];
     if (typed && !reduceMotion) {
         let r = 0, i = roles[0].length, deleting = true;
