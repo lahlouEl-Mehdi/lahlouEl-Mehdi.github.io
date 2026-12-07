@@ -241,16 +241,31 @@
                         <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h10M4 17h7" /><circle cx="18" cy="16" r="3"/><path d="M20.2 18.2 22 20"/></svg>
                     </div>
                     <p class="mono pc-date">Sept. 2025 – 2026</p>
-                    <h3>ODB – On Demand Buffer</h3>
-                    <p class="pc-desc">Protocole réseau et bibliothèque système optimisant les transferts de données dans des architectures multi-tiers.</p>
-                    <ul class="bullets small">
-                        <li>Transfert <strong>différé</strong> basé sur <code>LD_PRELOAD</code> et <code>mprotect</code> : les données ne transitent qu'à la demande.</li>
-                        <li>Système de mémoire distante et mesure des gains de performance.</li>
-                        <li>Chaîne de tests pour la fiabilité et la maintenabilité.</li>
-                    </ul>
-                    <p class="pc-why"><span class="mono">// embarqué</span> Gestion mémoire au niveau de la MMU (<code>mprotect</code>) et communication réseau en C.</p>
-                    <div class="tags"><span>C</span><span>TCP</span><span>Linux</span><span>Mémoire virtuelle</span></div>
-                    <p class="pc-team mono">Projet d'équipe · 6 personnes</p>
+            <h3>ODB – On Demand Buffer</h3>
+            <p class="pc-desc">
+                Transfert de données à la demande dans une architecture multi-tiers
+                sous Linux, avec possibilité de traitement côté serveur.
+            </p>
+            <ul class="bullets small">
+                <li>
+                    Développement d'un <strong>serveur relais</strong> et de la
+                    bibliothèque ODB en <strong>C sous Linux</strong>.
+                </li>
+                <li>
+                    Adaptation des appels <code>read</code> et <code>write</code>
+                    avec <code>LD_PRELOAD</code> pour déclencher le transfert
+                    <strong>TCP</strong> lorsque l'application a besoin des données.
+                </li>
+                <li>
+                    Tests fonctionnels de récupération à la demande de
+                    <strong>pages web, images et vidéos</strong> entre trois applications.
+                </li>
+            </ul>
+            <div class="tags">
+                <span>C</span><span>Linux</span><span>TCP</span>
+                <span>LD_PRELOAD</span><span>mprotect</span><span>Mémoire virtuelle</span>
+            </div>
+            <p class="pc-team mono">Projet d'équipe · 6 personnes</p>
                 </article>
 
                 <article class="project-card reveal spot" data-cat="hardware">
